@@ -1,3 +1,7 @@
+<table align="center">
+<tr>
+<td align="center" width="1200">
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;weight=800&amp;size=46&amp;duration=2400&amp;pause=4500&amp;color=E23636&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=530&amp;height=78&amp;lines=ADHITHYAN+K+R" alt="Adhithyan K R" />
 </p>
@@ -23,7 +27,7 @@
   <a href="https://www.instagram.com/the.adhithyan/"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram" /></a>
 </p>
 
----
+<hr />
 
 <h3 align="center">Behind the screen</h3>
 
@@ -44,17 +48,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NithinMartian"><img src="./assets/crew/nithin.svg" width="11%" alt="G" title="NithinMartian" /></a><!--
-  --><a href="https://github.com/Awinshaju"><img src="./assets/crew/awin.svg" width="11%" alt="R" title="Awinshaju" /></a><!--
-  --><a href="https://github.com/Mathew04102004"><img src="./assets/crew/mathew.svg" width="11%" alt="E" title="Mathew04102004" /></a><!--
-  --><a href="https://github.com/anakha6282"><img src="./assets/crew/anakha.svg" width="11%" alt="A" title="anakha6282" /></a><!--
-  --><a href="https://github.com/alnasony123"><img src="./assets/crew/alna.svg" width="11%" alt="T" title="alnasony123" /></a><!--
-  --><a href="https://github.com/Nexdrale"><img src="./assets/crew/nexdrale.svg" width="11%" alt="E" title="Nexdrale" /></a><!--
-  --><a href="https://github.com/Aswin-sta"><img src="./assets/crew/aswin.svg" width="11%" alt="S" title="Aswin-sta" /></a><!--
-  --><a href="https://github.com/PriyaBinoy"><img src="./assets/crew/priya.svg" width="11%" alt="T" title="PriyaBinoy" /></a>
+  <a href="https://github.com/NithinMartian"><img src="./assets/crew/nithin.svg" width="11%" alt="G" title="Sung Jinwoo · NithinMartian" /></a><!--
+  --><a href="https://github.com/Awinshaju"><img src="./assets/crew/awin.svg" width="11%" alt="R" title="Batman · Awinshaju" /></a><!--
+  --><a href="https://github.com/Mathew04102004"><img src="./assets/crew/mathew.svg" width="11%" alt="E" title="Superman · Mathew04102004" /></a><!--
+  --><a href="https://github.com/anakha6282"><img src="./assets/crew/anakha.svg" width="11%" alt="A" title="Cha Hae-In · anakha6282" /></a><!--
+  --><a href="https://github.com/alnasony123"><img src="./assets/crew/alna.svg" width="11%" alt="T" title="Mikasa Ackerman · alnasony123" /></a><!--
+  --><a href="https://github.com/Nexdrale"><img src="./assets/crew/nexdrale.svg" width="11%" alt="E" title="Red Hood · Nexdrale" /></a><!--
+  --><a href="https://github.com/Aswin-sta"><img src="./assets/crew/aswin.svg" width="11%" alt="S" title="Levi Ackerman · Aswin-sta" /></a><!--
+  --><a href="https://github.com/PriyaBinoy"><img src="./assets/crew/priya.svg" width="11%" alt="T" title="Wonder Woman · PriyaBinoy" /></a>
 </p>
 
----
+<hr />
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=theadhithyankr&amp;theme=github_dark" width="100%" alt="Adhithyan’s GitHub activity" />
@@ -63,3 +67,7 @@
 <p align="center">
   <sub>Have something interesting in mind? <a href="mailto:theadhithyankr@gmail.com">You know where to find me.</a></sub>
 </p>
+
+</td>
+</tr>
+</table>

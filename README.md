@@ -1,130 +1,62 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=35&pause=2000&color=E23636&center=true&vCenter=true&width=700&height=75&lines=ADHITHYAN+K+R" alt="ADHITHYAN K R" />
-</h1>
+# Adhithyan K R
+
+**Software engineer · Founder & CEO of Spreadle**
+
+[LinkedIn](https://www.linkedin.com/in/adhithyan-k-r/) · [Email](mailto:theadhithyankr@gmail.com) · [Instagram](https://www.instagram.com/the.adhithyan/) · [GitHub](https://github.com/theadhithyankr)
+
+I build apps for phones, desktops, and the occasional living room TV. At Spreadle, I usually end up involved in everything from the first sketch to the production logs.
+
+## Selected projects
+
+### [Livewire](https://github.com/theadhithyankr/livewire-tv) · Android TV and Kotlin
+
+My parents wanted their cable TV back. Every time they wanted to switch Malayalam news channels, they had to search YouTube with a TV remote.
+
+I built Livewire so they could press **Channel Up** or type a channel number. I manage the lineup from a React dashboard, and the TV and phone apps pick up the changes.
+
+### [Paycebo](https://github.com/theadhithyankr/paycebo) · React Native and Expo
+
+What if saving for headphones felt like paying a friend? In Paycebo, each goal has its own conversation. Record ₹100 toward the headphones and the app shows how much you can still spend today. The numbers stay on your device.
 
 <p align="center">
-  <strong>Software Engineer · CEO & Founder of Spreadle</strong>
+  <a href="https://github.com/theadhithyankr/paycebo#preview"><img src="https://raw.githubusercontent.com/theadhithyankr/paycebo/main/docs/images/screenshots/home-light-phone.png" width="25%" alt="Paycebo home showing ₹440 safe to spend" /></a>
+  &nbsp;
+  <a href="https://github.com/theadhithyankr/paycebo#preview"><img src="https://raw.githubusercontent.com/theadhithyankr/paycebo/main/docs/images/screenshots/goal-chat-phone.png" width="25%" alt="A ₹100 contribution toward a ₹500 headphones goal" /></a>
+  &nbsp;
+  <a href="https://github.com/theadhithyankr/paycebo#preview"><img src="https://raw.githubusercontent.com/theadhithyankr/paycebo/main/docs/images/screenshots/allowance-phone.png" width="25%" alt="A daily food allowance with ₹100 remaining" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1800&color=E23636&center=true&vCenter=true&width=700&lines=Building+things.+Figuring+things+out.;I+breathe+air.;Probably+working+on+something+I+can't+show+you+yet." alt="A little personality" />
-</p>
+### [Folio](https://github.com/theadhithyankr/folio) · Windows and Android
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/adhithyan-k-r/">
-    <img src="https://img.icons8.com/color/96/linkedin.png" width="40" height="40" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:theadhithyankr@gmail.com">
-    <img src="https://img.icons8.com/color/96/gmail-new.png" width="40" height="40" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/theadhithyankr">
-    <img src="https://img.icons8.com/ios-glyphs/96/ffffff/github.png" width="40" height="40" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/the.adhithyan/">
-    <img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram" />
-  </a>
-</p>
+Folio puts ebooks, PDFs, and comics on one shelf. You can browse Project Gutenberg and the Internet Archive right in the reader. A local SQLite database keeps your bookmarks and reading progress on your device. [Download Folio](https://github.com/theadhithyankr/folio/releases)
 
----
+### [Code Cop](https://github.com/theadhithyankr/auto-commit-message-generator) · VS Code and TypeScript
 
-### Behind the screen
+Code Cop reads a Git diff and drafts a Conventional Commit in the Source Control panel. You can edit the message before committing and switch AI providers from the command palette. [Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=spreadle.spreadle-ai-commit-gen)
 
-I'm the **CEO and Founder of Spreadle**. I build websites, apps,
-developer tools, and automation—and usually end up involved in
-everything from the first idea to the production logs.
+[More projects, including EvidenceIQ and my RPG portfolio](https://github.com/theadhithyankr/theadhithyankr/blob/main/PROJECTS.md) · [All repositories](https://github.com/theadhithyankr?tab=repositories)
 
-I like knowing how things work, making useful things,
-and having people around who enjoy doing the same.
+## How I work
+
+I don't have a favourite framework. I like figuring out how things work, building something useful, and leaving the code easy to change.
 
 AI is part of my workflow. So is reading the code it writes.
 
-### Things I work on
-
-Most of what I'm building is still under wraps.
-
-The not-so-secret stuff? You can explore it
-[here](https://github.com/theadhithyankr?tab=repositories).
-
-I'll talk about the rest when it's ready. Probably.
-
----
-
-### How I build
-
-I don't have a favourite language or framework.
-I use whatever fits the problem best.
-
-Sometimes that's something I already know. Sometimes it means
-learning something new. The goal is to build something that works
-well and makes sense to maintain.
+Away from the keyboard, I lift, practise calisthenics, and play football. Sometimes stepping away from the screen fixes the bug.
 
 ### Loyal apprentices
 
-People who learned from the greatest.
+<a href="https://github.com/NithinMartian"><img src="https://github.com/NithinMartian.png?size=160" width="32" height="32" alt="" />&nbsp;Nithin</a> &nbsp;
+<a href="https://github.com/Awinshaju"><img src="https://github.com/Awinshaju.png?size=160" width="32" height="32" alt="" />&nbsp;Awin</a> &nbsp;
+<a href="https://github.com/Mathew04102004"><img src="https://github.com/Mathew04102004.png?size=160" width="32" height="32" alt="" />&nbsp;Mathew</a> &nbsp;
+<a href="https://github.com/anakha6282"><img src="https://github.com/anakha6282.png?size=160" width="32" height="32" alt="" />&nbsp;Anakha</a> &nbsp;
+<a href="https://github.com/alnasony123"><img src="https://github.com/alnasony123.png?size=160" width="32" height="32" alt="" />&nbsp;Alna</a> &nbsp;
+<a href="https://github.com/Nexdrale"><img src="https://github.com/Nexdrale.png?size=160" width="32" height="32" alt="" />&nbsp;Nexdrale</a> &nbsp;
+<a href="https://github.com/Aswin-sta"><img src="https://avatars.githubusercontent.com/Aswin-sta" width="32" height="32" alt="" />&nbsp;Aswin</a>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/NithinMartian">
-        <img src="https://github.com/NithinMartian.png?size=160" width="72" height="72" alt="Nithin" /><br/>
-        <sub><b>Nithin</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Awinshaju">
-        <img src="https://github.com/Awinshaju.png?size=160" width="72" height="72" alt="Awin" /><br/>
-        <sub><b>Awin</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Mathew04102004">
-        <img src="https://github.com/Mathew04102004.png?size=160" width="72" height="72" alt="Mathew" /><br/>
-        <sub><b>Mathew</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/anakha6282">
-        <img src="https://github.com/anakha6282.png?size=160" width="72" height="72" alt="Anakha" /><br/>
-        <sub><b>Anakha</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/alnasony123">
-        <img src="https://github.com/alnasony123.png?size=160" width="72" height="72" alt="Alna" /><br/>
-        <sub><b>Alna</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Nexdrale">
-        <img src="https://github.com/Nexdrale.png?size=160" width="72" height="72" alt="Nexdrale" /><br/>
-        <sub><b>Nexdrale</b></sub>
-      </a>
-    </td>
-   <td align="center">
-  <a href="https://github.com/Aswin-sta">
-    <img src="https://avatars.githubusercontent.com/Aswin-sta"
-         width="72" height="72" alt="Aswin" /><br/>
-    <sub><b>Aswin</b></sub>
-  </a>
-</td>
-  </tr>
-</table>
+<details>
+<summary>GitHub activity</summary>
 
----
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=theadhithyankr&amp;theme=github_dark" width="100%" alt="GitHub contribution summary for Adhithyan K R" />
 
-### Somewhere between commits
-
-Lifting, learning calisthenics, playing football and Jack of all trades and master of many.
-Sometimes stepping away from the screen fixes the bug.
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=theadhithyankr&theme=github_dark"
-       width="100%" alt="GitHub contribution summary" />
-</p>
-
-<p align="center">
-  <sub>Have something interesting in mind? You know where to find me.</sub>
-</p>
+</details>

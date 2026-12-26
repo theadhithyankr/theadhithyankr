@@ -25,36 +25,26 @@
 
 ---
 
-<h3 align="center">Behind the screen</h3>
+<h3 align="center">My three favourite lies</h3>
 
 <p align="center">
-  I like figuring out how things work<br/>
-  and being around people who do too.
-</p>
-
-<p align="center">
-  Off screen, I lift, play football and try to make calisthenics look as easy as it did in the video.
+  <img src="./assets/one-more.svg" width="540" alt="At the gym, one more set. On the pitch, one more game. On the rings, one more try." />
 </p>
 
 <h3 align="center">Loyal apprentices</h3>
 
 <p align="center">
-  People who learned from the greatest.<br/>
-  <sub>I also wrote this section.</sub>
+  They took care of the learning. I took care of the yearbook photos.
 </p>
 
 <p align="center">
-  <a href="https://github.com/NithinMartian"><img src="https://github.com/NithinMartian.png?size=160" width="11%" alt="Nithin" title="Nithin" /></a>
-  <a href="https://github.com/Awinshaju"><img src="https://github.com/Awinshaju.png?size=160" width="11%" alt="Awin" title="Awin" /></a>
-  <a href="https://github.com/Mathew04102004"><img src="https://github.com/Mathew04102004.png?size=160" width="11%" alt="Mathew" title="Mathew" /></a>
-  <a href="https://github.com/anakha6282"><img src="https://github.com/anakha6282.png?size=160" width="11%" alt="Anakha" title="Anakha" /></a>
-  <a href="https://github.com/alnasony123"><img src="https://github.com/alnasony123.png?size=160" width="11%" alt="Alna" title="Alna" /></a>
-  <a href="https://github.com/Nexdrale"><img src="https://github.com/Nexdrale.png?size=160" width="11%" alt="Nexdrale" title="Nexdrale" /></a>
-  <a href="https://github.com/Aswin-sta"><img src="https://avatars.githubusercontent.com/Aswin-sta" width="11%" alt="Aswin" title="Aswin" /></a>
-</p>
-
-<p align="center">
-  <sub><a href="https://github.com/NithinMartian">Nithin</a> &nbsp;·&nbsp; <a href="https://github.com/Awinshaju">Awin</a> &nbsp;·&nbsp; <a href="https://github.com/Mathew04102004">Mathew</a> &nbsp;·&nbsp; <a href="https://github.com/anakha6282">Anakha</a> &nbsp;·&nbsp; <a href="https://github.com/alnasony123">Alna</a> &nbsp;·&nbsp; <a href="https://github.com/Nexdrale">Nexdrale</a> &nbsp;·&nbsp; <a href="https://github.com/Aswin-sta">Aswin</a></sub>
+  <a href="https://github.com/NithinMartian"><img src="./assets/crew/nithin.svg" width="73" alt="Nithin · shocked white cat" /></a>
+  <a href="https://github.com/Awinshaju"><img src="./assets/crew/awin.svg" width="73" alt="Awin · side-eye Shiba" /></a>
+  <a href="https://github.com/Mathew04102004"><img src="./assets/crew/mathew.svg" width="73" alt="Mathew · monkey professor" /></a>
+  <a href="https://github.com/anakha6282"><img src="./assets/crew/anakha.svg" width="73" alt="Anakha · cat in a bunny bonnet" /></a>
+  <a href="https://github.com/alnasony123"><img src="./assets/crew/alna.svg" width="73" alt="Alna · hamster with full cheeks" /></a>
+  <a href="https://github.com/Nexdrale"><img src="./assets/crew/nexdrale.svg" width="73" alt="Nexdrale · capybara in shades" /></a>
+  <a href="https://github.com/Aswin-sta"><img src="./assets/crew/aswin.svg" width="73" alt="Aswin · wide-angle duck" /></a>
 </p>
 
 ---

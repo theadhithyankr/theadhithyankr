@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="106" viewBox="0 0 540 106">
+  <title>One more set. One more game. One more try.</title>
+  <style>
+    text { font: 600 18px Arial, sans-serif; fill: #24292f; text-anchor: middle; }
+    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
+  </style>
+  <path d="M180 17v65M360 17v65" stroke="#858b95" opacity=".3"/>
+  <g fill="none" stroke="#ed4046" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(90 34) rotate(-35)">
+      <path d="M-14 -3h28M-14 3h28M-30 0h-3M30 0h3"/>
+      <rect x="-22" y="-17" width="8" height="34" rx="3"/>
+      <rect x="-30" y="-11" width="8" height="22" rx="3"/>
+      <rect x="14" y="-17" width="8" height="34" rx="3"/>
+      <rect x="22" y="-11" width="8" height="22" rx="3"/>
+    </g>
+    <g transform="translate(270 34)" stroke-width="2.7">
+      <circle r="25"/>
+      <path d="M0 -10 10 -3 6 8H-6L-10 -3Z" fill="#ed4046"/>
+      <path d="M0 -10v-10M10 -3l10 -4M6 8l7 9M-6 8l-7 9M-10 -3l-10 -4"/>
+      <path d="M-9 -23 0 -19 9 -23M19 -16 19 -7 25 0M22 12 13 17 11 22M-11 22 -13 17 -22 12M-25 0 -19 -7 -19 -16"/>
+    </g>
+    <g transform="translate(450 34)">
+      <path d="M-18 -25V-1h5v-24M13 -25V-1h5v-24"/>
+      <circle cx="-15.5" cy="11" r="12"/>
+      <circle cx="15.5" cy="11" r="12"/>
+    </g>
+  </g>
+  <text x="90" y="90">“One more set.”</text>
+  <text x="270" y="90">“One more game.”</text>
+  <text x="450" y="90">“One more try.”</text>
+</svg>

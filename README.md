@@ -25,26 +25,33 @@
 
 ---
 
-<h3 align="center">My three favourite lies</h3>
+<h3 align="center">Behind the screen</h3>
 
 <p align="center">
-  <img src="./assets/one-more.svg" width="540" alt="At the gym, one more set. On the pitch, one more game. On the rings, one more try." />
+  I like figuring out how things work<br/>
+  and being around people who do too.
+</p>
+
+<p align="center">
+  Off screen, I lift, play football and try to make calisthenics look as easy as it did in the video.
 </p>
 
 <h3 align="center">Loyal apprentices</h3>
 
 <p align="center">
-  They took care of the learning. I took care of the yearbook photos.
+  People who learned from the greatest.<br/>
+  <sub>I also wrote this section.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/NithinMartian"><img src="./assets/crew/nithin.svg" width="73" alt="Nithin · shocked white cat" /></a>
-  <a href="https://github.com/Awinshaju"><img src="./assets/crew/awin.svg" width="73" alt="Awin · side-eye Shiba" /></a>
-  <a href="https://github.com/Mathew04102004"><img src="./assets/crew/mathew.svg" width="73" alt="Mathew · monkey professor" /></a>
-  <a href="https://github.com/anakha6282"><img src="./assets/crew/anakha.svg" width="73" alt="Anakha · cat in a bunny bonnet" /></a>
-  <a href="https://github.com/alnasony123"><img src="./assets/crew/alna.svg" width="73" alt="Alna · hamster with full cheeks" /></a>
-  <a href="https://github.com/Nexdrale"><img src="./assets/crew/nexdrale.svg" width="73" alt="Nexdrale · capybara in shades" /></a>
-  <a href="https://github.com/Aswin-sta"><img src="./assets/crew/aswin.svg" width="73" alt="Aswin · wide-angle duck" /></a>
+  <a href="https://github.com/NithinMartian"><img src="./assets/crew/nithin.svg" width="11%" alt="G" title="NithinMartian" /></a><!--
+  --><a href="https://github.com/Awinshaju"><img src="./assets/crew/awin.svg" width="11%" alt="R" title="Awinshaju" /></a><!--
+  --><a href="https://github.com/Mathew04102004"><img src="./assets/crew/mathew.svg" width="11%" alt="E" title="Mathew04102004" /></a><!--
+  --><a href="https://github.com/anakha6282"><img src="./assets/crew/anakha.svg" width="11%" alt="A" title="anakha6282" /></a><!--
+  --><a href="https://github.com/alnasony123"><img src="./assets/crew/alna.svg" width="11%" alt="T" title="alnasony123" /></a><!--
+  --><a href="https://github.com/Nexdrale"><img src="./assets/crew/nexdrale.svg" width="11%" alt="E" title="Nexdrale" /></a><!--
+  --><a href="https://github.com/Aswin-sta"><img src="./assets/crew/aswin.svg" width="11%" alt="S" title="Aswin-sta" /></a><!--
+  --><a href="https://github.com/PriyaBinoy"><img src="./assets/crew/priya.svg" width="11%" alt="T" title="PriyaBinoy" /></a>
 </p>
 
 ---

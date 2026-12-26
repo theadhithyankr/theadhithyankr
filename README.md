@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Software Engineer &nbsp;·&nbsp; Founder &amp; CEO of Spreadle</strong>
+  <strong>Software Engineer · Founder &amp; CEO of Spreadle</strong>
 </p>
 
 <p align="center">
@@ -11,24 +11,16 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adhithyan-k-r/">
-    <img src="https://img.icons8.com/color/96/linkedin.png" width="40" height="40" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/adhithyan-k-r/"><img src="https://img.icons8.com/color/96/linkedin.png" width="40" height="40" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:theadhithyankr@gmail.com">
-    <img src="https://img.icons8.com/color/96/gmail-new.png" width="40" height="40" alt="Email" />
-  </a>
+  <a href="mailto:theadhithyankr@gmail.com"><img src="https://img.icons8.com/color/96/gmail-new.png" width="40" height="40" alt="Email" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/theadhithyankr">
-    <picture>
+  <a href="https://github.com/theadhithyankr"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.icons8.com/ios-glyphs/96/ffffff/github.png" />
       <img src="https://img.icons8.com/ios-glyphs/96/24292f/github.png" width="40" height="40" alt="GitHub" />
-    </picture>
-  </a>
+    </picture></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/the.adhithyan/">
-    <img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram" />
-  </a>
+  <a href="https://www.instagram.com/the.adhithyan/"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram" /></a>
 </p>
 
 ---
@@ -36,13 +28,12 @@
 <h3 align="center">Behind the screen</h3>
 
 <p align="center">
-  I like knowing how things work, making useful things,<br/>
-  and having people around who enjoy doing the same.
+  I like figuring out how things work<br/>
+  and being around people who do too.
 </p>
 
 <p align="center">
-  When I’m away from the screen, I’m usually lifting, playing football,<br/>
-  or trying to make calisthenics look as easy as it did in the video.
+  Off screen, I lift, play football and try to make calisthenics look as easy as it did in the video.
 </p>
 
 <h3 align="center">Loyal apprentices</h3>
